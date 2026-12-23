@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playlists - offline music for Android, with Lopsha albums</title>
+<meta name="description" content="A free Android player for your own playlists, offline, with 16 albums by Lopsha and Aleksei Prokhorov one tap away.">
+<meta property="og:title" content="Playlists - offline music for Android">
+<meta property="og:description" content="Your own playlists, offline. 16 albums to download, or add your own files.">
+<meta property="og:image" content="https://socproof.github.io/lopsha-music/img/covers/grey-cathedral.jpg">
+<link rel="icon" href="img/covers/nocturnal-static.jpg">
+<style>
+:root{--paper:#fdfdfb;--paper-2:#ecebe5;--ink:#14161b;--ink-2:#1d2128;--fog:#a9b0bb;--rule:#2f3540;--amber:#e0a458;
+--type:"American Typewriter","Courier Prime","Cutive Mono","Courier New",serif-monospace,monospace;
+--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper-2);font:17px/1.6 var(--body)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.type{font-family:var(--type);font-weight:400;line-height:1.15}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.lead{color:var(--fog);max-width:62ch;margin-bottom:40px}
+
+header{background:var(--paper);color:var(--ink);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:22px;font-family:var(--type)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:end;padding-top:48px}
+.hero-text{padding-bottom:88px;align-self:center}
+h1{font-size:clamp(48px,9vw,104px);letter-spacing:-.02em;margin-bottom:18px}
+.sub{font-size:clamp(19px,2.2vw,24px);max-width:30ch;margin-bottom:32px}
+.button{display:inline-block;text-align:center;background:var(--ink);color:var(--paper);text-decoration:none;font:20px var(--type);padding:18px 34px;box-shadow:6px 6px 0 var(--amber);transition:transform .12s,box-shadow .12s}
+.button:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--amber)}
+.meta{margin-top:20px;font-size:14px;color:#555b66}
+.listen{display:inline-block;padding:14px 0;font:17px var(--type)}
+.figure{width:100%;max-height:600px;object-fit:contain;object-position:bottom;align-self:end;mix-blend-mode:multiply}
+.tear{display:block;width:100%;height:44px;fill:var(--ink-2);position:absolute;bottom:-1px;left:0}
+
+section{padding:88px 0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+figure img{border:8px solid #000;border-radius:30px;box-shadow:0 0 0 1px var(--rule),0 24px 60px rgba(0,0,0,.45)}
+figure:nth-child(2){transform:translateY(32px)}
+figcaption{margin-top:20px;text-align:center}
+figcaption b{display:block;font:400 21px var(--type);color:var(--paper);margin-bottom:6px}
+figcaption span{color:var(--fog);font-size:15px}
+
+.albums{background:var(--ink-2);border-bottom:1px solid var(--rule)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
+.grid img{width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.grid p{font:15px/1.35 var(--type);margin-top:10px}
+.credits{font-size:14px;margin:40px 0 0}
+
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.features div{background:var(--ink);padding:26px}
+.features h3{font-size:20px;margin-bottom:8px;color:var(--paper)}
+.features p{color:var(--fog);font-size:15px}
+
+.install{background:var(--paper);color:var(--ink)}
+ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-bottom:44px}
+ol li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+ol li::before{content:counter(s);font:44px var(--type);display:block}
+.install .lead{color:#555b66}
+
+h3+.links,.links+h3{margin-top:12px}
+.links+h3{margin-top:32px}
+.links{display:flex;flex-wrap:wrap;gap:16px}
+.links a{font:19px var(--type);text-decoration:none;border:1px solid var(--fog);padding:12px 24px}
+.links a:hover{border-color:var(--amber);color:var(--amber)}
+footer{border-top:1px solid var(--rule);padding:32px 0 56px;color:var(--fog);font-size:13px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+@media (max-width:820px){
+.hero{grid-template-columns:1fr;padding-top:36px}
+.hero-text{padding-bottom:0}
+.figure{max-height:380px;margin-top:24px}
+.shots,.features,ol{grid-template-columns:1fr}
+.shots figure{max-width:300px;margin:0 auto}
+figure:nth-child(2){transform:none}
+.grid{grid-template-columns:repeat(2,1fr)}
+section{padding:64px 0}
+}
+@media (max-width:360px){.button{font-size:18px;padding:16px 22px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap top"><span>Lopsha</span></div>
+<div class="wrap hero">
+<div class="hero-text">
+<h1>Playlists</h1>
+<p class="sub">Offline music on your phone. 16 albums to download in one tap, or add your own tracks.</p>
+<a class="button apk" href="https://github.com/socproof/lopsha-music/releases/download/app-2.1/Playlists-2.1.apk">Download for Android</a>
+<p class="meta">Version 2.1 · APK, 67 MB · Android 8 or newer, 64-bit ARM · free, no ads, no account</p>
+<a class="listen" href="#listen">Or listen online first</a>
+</div>
+<img class="figure" src="img/figure.jpg" alt="">
+</div>
+<svg class="tear" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44V22l43 6 38-14 52 11 41-9 47 13 60-17 39 9 55-4 44 14 58-19 49 11 36-6 61 13 47-16 53 8 42-5 57 15 46-18 62 10 39-7 51 12 48-13 55 9 37-10 40 7V44z"/></svg>
+</header>
+
+<main>
+<section class="albums">
+<div class="wrap">
+<h2>What is inside</h2>
+<p class="lead">Instrumental and electronic music comes out as Lopsha, classical guitar as Aleksei Prokhorov. Both are the same person. Black metal and post-punk, trip-hop, game music, guitar sonatas, Znamenny chant and a concert from 2010.</p>
+<div class="grid">
+<div><img loading="lazy" src="img/covers/for-akira-i.jpg" alt=""><p>For Akira I</p></div>
+<div><img loading="lazy" src="img/covers/nocturnal-static.jpg" alt=""><p>Nocturnal Static</p></div>
+<div><img loading="lazy" src="img/covers/where-grief-goes-quiet.jpg" alt=""><p>Where Grief Goes Quiet</p></div>
+<div><img loading="lazy" src="img/covers/grey-cathedral.jpg" alt=""><p>Grey Cathedral</p></div>
+<div><img loading="lazy" src="img/covers/kaldt-skrekk.jpg" alt=""><p>Kaldt Skrekk</p></div>
+<div><img loading="lazy" src="img/covers/pyatnashkas-yard.jpg" alt=""><p>Pyatnashka's Yard</p></div>
+<div><img loading="lazy" src="img/covers/a-million-gold.jpg" alt=""><p>A Million Gold</p></div>
+<div><img loading="lazy" src="img/covers/znamenny-chant.jpg" alt=""><p>Znamenny Chant</p></div>
+<div><img loading="lazy" src="img/covers/music-of-open-doors.jpg" alt=""><p>Music of Open Doors</p></div>
+<div><img loading="lazy" src="img/covers/crystal-ship-2010.jpg" alt=""><p>Crystal Ship</p></div>
+<div><img loading="lazy" src="img/covers/guitar-sonatas.jpg" alt=""><p>Guitar Sonatas</p></div>
+<div><img loading="lazy" src="img/covers/concerto-two-guitars.jpg" alt=""><p>Concerto for Two Guitars and Orchestra</p></div>
+<div><img loading="lazy" src="img/covers/retro-suite.jpg" alt=""><p>Retro Suite</p></div>
+<div><img loading="lazy" src="img/covers/seven-dwarfs.jpg" alt=""><p>Seven Dwarfs and One More</p></div>
+<div><img loading="lazy" src="img/covers/malachite-casket.jpg" alt=""><p>The Malachite Casket</p></div>
+<div><img loading="lazy" src="img/covers/don-quixote.jpg" alt=""><p>The Legend of Don Quixote</p></div>
+</div>
+<p class="lead credits">Guitar Sonatas, Retro Suite, the Concerto, Seven Dwarfs and One More, The Malachite Casket and The Legend of Don Quixote: music by Evgeny Baev. Guitars in the Concerto: Gleb Chechin and Aleksei Prokhorov. Znamenny Chant is sung by the choir of the Church of Our Lady of the Sign, Savvatyevo.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap shots">
+<figure><img loading="lazy" src="img/albums.jpg" alt="List of albums with download buttons"><figcaption><b>Albums from the start</b><span>One button, and the album is on your phone.</span></figcaption></figure>
+<figure><img loading="lazy" src="img/album.jpg" alt="Grey Cathedral album with its track list"><figcaption><b>Plays offline</b><span>With the screen off too. Plug into the car with an AUX cable.</span></figcaption></figure>
+<figure><img loading="lazy" src="img/player.jpg" alt="A playlist with the player"><figcaption><b>Your own order</b><span>Add files from your phone and drag tracks into any order.</span></figcaption></figure>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>What it does</h2>
+<p class="lead">A plain player with big buttons, in English and Russian.</p>
+<div class="features">
+<div><h3>Your playlists</h3><p>Create, rename, copy tracks between them.</p></div>
+<div><h3>Your files</h3><p>MP3, M4A, FLAC, WAV, OGG and more straight from the phone. Files are copied into the app.</p></div>
+<div><h3>Track search</h3><p>Find a track by name on YouTube or SoundCloud and save it as mp3. Download only what you are allowed to.</p></div>
+<div><h3>Offline</h3><p>Everything downloaded plays without internet, in the background and with the screen off.</p></div>
+<div><h3>As you like</h3><p>Repeat, shuffle, drag to reorder, resume where you stopped.</p></div>
+<div><h3>Nothing extra</h3><p>Free, no ads, no account.</p></div>
+</div>
+</div>
+</section>
+
+<section class="install">
+<div class="wrap">
+<h2>How to install</h2>
+<p class="lead">The app is not on Google Play, so your phone will ask for permission. That is normal for APK files.</p>
+<ol>
+<li>Open this page on your phone and tap Download.</li>
+<li>Open the file and allow installing from this source. If Play Protect warns about an unknown app, choose More details, then Install anyway.</li>
+<li>Start Playlists, download an album or make your own playlist.</li>
+</ol>
+<a class="button apk" href="https://github.com/socproof/lopsha-music/releases/download/app-2.1/Playlists-2.1.apk">Download for Android</a>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2 id="listen">Listen and follow</h2>
+<p class="lead">New releases and videos.</p>
+<div class="links">
+<a href="https://www.youtube.com/@aprokhorovmusic">YouTube</a>
+<a href="https://www.instagram.com/aprokhorovmusic">Instagram</a>
+<a href="https://www.facebook.com/aprokhorovmusic">Facebook</a>
+<a href="https://www.threads.com/@aprokhorovmusic">Threads</a>
+<a href="https://soundcloud.com/aprokhorovmusic">SoundCloud</a>
+</div>
+<h3>Lopsha</h3>
+<div class="links">
+<a href="https://lopsha.bandcamp.com">Bandcamp</a>
+<a href="https://open.spotify.com/artist/0RlkJz4GRaJEX8c0s2IhAQ">Spotify</a>
+<a href="https://music.apple.com/artist/6784896658">Apple Music</a>
+</div>
+<h3>Classical guitar, Aleksei Prokhorov</h3>
+<div class="links">
+<a href="https://alekseiprokhorov.bandcamp.com">Bandcamp</a>
+<a href="https://open.spotify.com/artist/40dQ3Lrgf9AaoGTNs59W6J">Spotify</a>
+<a href="https://music.apple.com/artist/6784896660">Apple Music</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Playlists is not affiliated with YouTube or SoundCloud. Search uses the open source program yt-dlp.</div></footer>
+
+</body>
+</html>
