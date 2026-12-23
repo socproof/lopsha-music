@@ -47,6 +47,10 @@ figcaption span{color:var(--fog);font-size:15px}
 .albums{background:var(--ink-2);border-bottom:1px solid var(--rule)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
 .grid img{width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.grid a{text-decoration:none}
+.grid img{transition:transform .15s}
+.grid a:hover img{transform:translateY(-4px)}
+.grid a:hover p{color:var(--amber)}
 .grid p{font:15px/1.35 var(--type);margin-top:10px}
 .credits{font-size:14px;margin:40px 0 0}
 
@@ -103,24 +107,24 @@ section{padding:64px 0}
 <section class="albums">
 <div class="wrap">
 <h2>What is inside</h2>
-<p class="lead">Instrumental and electronic music comes out as Lopsha, classical guitar as Aleksei Prokhorov. Both are the same person. Black metal and post-punk, trip-hop, game music, guitar sonatas, Znamenny chant and a concert from 2010.</p>
+<p class="lead">Instrumental and electronic music comes out as Lopsha, classical guitar as Aleksei Prokhorov. Both are the same person. Black metal and post-punk, trip-hop, game music, guitar sonatas, Znamenny chant and a concert from 2010. Tap a cover to listen on Bandcamp.</p>
 <div class="grid">
-<div><img loading="lazy" src="img/covers/for-akira-i.jpg" alt=""><p>For Akira I</p></div>
-<div><img loading="lazy" src="img/covers/nocturnal-static.jpg" alt=""><p>Nocturnal Static</p></div>
-<div><img loading="lazy" src="img/covers/where-grief-goes-quiet.jpg" alt=""><p>Where Grief Goes Quiet</p></div>
-<div><img loading="lazy" src="img/covers/grey-cathedral.jpg" alt=""><p>Grey Cathedral</p></div>
-<div><img loading="lazy" src="img/covers/kaldt-skrekk.jpg" alt=""><p>Kaldt Skrekk</p></div>
-<div><img loading="lazy" src="img/covers/pyatnashkas-yard.jpg" alt=""><p>Pyatnashka's Yard</p></div>
-<div><img loading="lazy" src="img/covers/a-million-gold.jpg" alt=""><p>A Million Gold</p></div>
-<div><img loading="lazy" src="img/covers/znamenny-chant.jpg" alt=""><p>Znamenny Chant</p></div>
-<div><img loading="lazy" src="img/covers/music-of-open-doors.jpg" alt=""><p>Music of Open Doors</p></div>
-<div><img loading="lazy" src="img/covers/crystal-ship-2010.jpg" alt=""><p>Crystal Ship</p></div>
-<div><img loading="lazy" src="img/covers/guitar-sonatas.jpg" alt=""><p>Guitar Sonatas</p></div>
-<div><img loading="lazy" src="img/covers/concerto-two-guitars.jpg" alt=""><p>Concerto for Two Guitars and Orchestra</p></div>
-<div><img loading="lazy" src="img/covers/retro-suite.jpg" alt=""><p>Retro Suite</p></div>
-<div><img loading="lazy" src="img/covers/seven-dwarfs.jpg" alt=""><p>Seven Dwarfs and One More</p></div>
-<div><img loading="lazy" src="img/covers/malachite-casket.jpg" alt=""><p>The Malachite Casket</p></div>
-<div><img loading="lazy" src="img/covers/don-quixote.jpg" alt=""><p>The Legend of Don Quixote</p></div>
+<a href="https://lopsha.bandcamp.com/album/for-akira-i"><img loading="lazy" src="img/covers/for-akira-i.jpg" alt=""><p>For Akira I</p></a>
+<a href="https://lopsha.bandcamp.com/album/nocturnal-static"><img loading="lazy" src="img/covers/nocturnal-static.jpg" alt=""><p>Nocturnal Static</p></a>
+<a href="https://lopsha.bandcamp.com/album/where-grief-goes-quiet"><img loading="lazy" src="img/covers/where-grief-goes-quiet.jpg" alt=""><p>Where Grief Goes Quiet</p></a>
+<a href="https://lopsha.bandcamp.com/album/grey-cathedral"><img loading="lazy" src="img/covers/grey-cathedral.jpg" alt=""><p>Grey Cathedral</p></a>
+<a href="https://lopsha.bandcamp.com/album/kaldt-skrekk"><img loading="lazy" src="img/covers/kaldt-skrekk.jpg" alt=""><p>Kaldt Skrekk</p></a>
+<a href="https://lopsha.bandcamp.com/album/pyatnashkas-yard"><img loading="lazy" src="img/covers/pyatnashkas-yard.jpg" alt=""><p>Pyatnashka's Yard</p></a>
+<a href="https://lopsha.bandcamp.com/album/a-million-gold"><img loading="lazy" src="img/covers/a-million-gold.jpg" alt=""><p>A Million Gold</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/znamenny-chant"><img loading="lazy" src="img/covers/znamenny-chant.jpg" alt=""><p>Znamenny Chant</p></a>
+<a href="https://lopsha.bandcamp.com/album/music-of-open-doors"><img loading="lazy" src="img/covers/music-of-open-doors.jpg" alt=""><p>Music of Open Doors</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/crystal-ship-2010"><img loading="lazy" src="img/covers/crystal-ship-2010.jpg" alt=""><p>Crystal Ship</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/guitar-sonatas"><img loading="lazy" src="img/covers/guitar-sonatas.jpg" alt=""><p>Guitar Sonatas</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/concerto-for-two-guitars-and-orchestra"><img loading="lazy" src="img/covers/concerto-two-guitars.jpg" alt=""><p>Concerto for Two Guitars and Orchestra</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/retro-suite"><img loading="lazy" src="img/covers/retro-suite.jpg" alt=""><p>Retro Suite</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/seven-dwarfs-and-one-more"><img loading="lazy" src="img/covers/seven-dwarfs.jpg" alt=""><p>Seven Dwarfs and One More</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/the-malachite-casket"><img loading="lazy" src="img/covers/malachite-casket.jpg" alt=""><p>The Malachite Casket</p></a>
+<a href="https://alekseiprokhorov.bandcamp.com/album/the-legend-of-don-quixote"><img loading="lazy" src="img/covers/don-quixote.jpg" alt=""><p>The Legend of Don Quixote</p></a>
 </div>
 <p class="lead credits">Guitar Sonatas, Retro Suite, the Concerto, Seven Dwarfs and One More, The Malachite Casket and The Legend of Don Quixote: music by Evgeny Baev. Guitars in the Concerto: Gleb Chechin and Aleksei Prokhorov. Znamenny Chant is sung by the choir of the Church of Our Lady of the Sign, Savvatyevo.</p>
 </div>
